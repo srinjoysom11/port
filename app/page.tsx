@@ -438,7 +438,7 @@ export default function Home() {
         >
           <div className="max-w-3xl">
             <a
-              href="/pdfs/knot-theory"
+              href="/pdfs/knot-theory.pdf"
               className="
                 block
                 rounded-xl
