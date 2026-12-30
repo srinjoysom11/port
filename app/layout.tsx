@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-import { Orbitron, JetBrains_Mono } from "next/font/google";
+import { Onest, Unbounded } from "next/font/google";
 
-const orbitron = Orbitron({
-  subsets: ["latin"],
-  variable: "--font-orbitron",
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-jetbrains",
-});
+const onest = Onest({ subsets: ["latin", "latin-ext"], variable: "--font-onest" });
+const unbounded = Unbounded({ subsets: ["latin"], variable: "--font-unbounded" });
 
 export const metadata: Metadata = {
-  title: "Srinjoy Som | Mathematics, code and knots",
+  title: "Srinjoy Som | Software engineer and mathematician",
   description:
-    "Srinjoy Som: software engineer and Mathematics & Computing graduate from IIT Guwahati. Projects, coursework and research on lattice knots.",
+    "Srinjoy Som: software engineer and Mathematics & Computing graduate from IIT Guwahati. Projects, courses and research.",
 };
 
 export default function RootLayout({
@@ -25,16 +18,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`
-          ${orbitron.variable}
-          ${jetbrains.variable}
-          bg-black text-white
-        `}
-      >
-        {children}
-      </body>
+    <html lang="en" className={`${onest.variable} ${unbounded.variable}`}>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   );
 }
