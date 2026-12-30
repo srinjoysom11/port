@@ -14,8 +14,9 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Srinjo Portfolio",
-  description: "Cyberpunk Mathematics Portfolio",
+  title: "Srinjoy Som | Mathematics, code and knots",
+  description:
+    "Srinjoy Som: software engineer and Mathematics & Computing graduate from IIT Guwahati. Projects, coursework and research on lattice knots.",
 };
 
 export default function RootLayout({
